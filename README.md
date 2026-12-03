@@ -1,7 +1,7 @@
 # Photo-guided Three.js reconstruction
 
-The miner gathers Three.js drafts through the competition witness, renders them beside the prompt photo,
-refines the strongest round after round and returns one module that stays inside the per-prompt limits.
+The miner gathers Three.js drafts through the competition witness, renders them beside the prompt photo, and
+rewrites the strongest from an ordered part list with a photo-matching checklist until one module remains.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
 
